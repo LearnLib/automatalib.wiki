@@ -17,7 +17,7 @@ Please note that in AutomataLib, the fact whether or not a state is initial is *
 == Examples ==
 
 |= Machine model |= Java type |= State property (type) |= Transition property (type) |
-| DFA | {{{DFA<S,I>}}} | acceptance ({{{Boolean}}}) | none ({{{Void}}}) |
-| NFA | {{{NFA<S,I>}}} | acceptance ({{{Boolean}}}) | none ({{{Void}}}) |
+| DFA | {{{DFA<S,I>}}} ([[source|https://github.com/misberner/automatalib/blob/master/api/src/main/java/net/automatalib/automata/fsa/DFA.java]])| acceptance ({{{Boolean}}}) | none ({{{Void}}}) |
+| NFA | {{{NFA<S,I>}}} ([[source|https://github.com/misberner/automatalib/blob/master/api/src/main/java/net/automatalib/automata/fsa/NFA.java]]) | acceptance ({{{Boolean}}}) | none ({{{Void}}}) |
 | Mealy machine | {{{Mealy Machine<S,I,T,O>}}} ([[source|https://github.com/misberner/automatalib/blob/master/api/src/main/java/net/automatalib/automata/transout/MealyMachine.java]]) | none ({{{Void}}}) | output symbol ({{{O}}}) |
 | Moore machine | {{{MooreMachine<S,I,T,O>}}} ([[source|https://github.com/misberner/automatalib/blob/master/api/src/main/java/net/automatalib/automata/transout/MooreMachine.java]]) | state output ({{{O}}}) | none ({{{Void}}}) |
