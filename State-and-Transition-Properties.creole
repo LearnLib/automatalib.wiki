@@ -1,0 +1,9 @@
+= State and Transition Properties =
+
+
+== Examples ==
+
+|= Machine model |= Java type |= State property (type) |= Transition property (type) |
+| DFA | {{{DFA<S,I>}}} | acceptance ({{{Boolean}}}) | none ({{{Void}}} |
+| NFA | {{{NFA<S,I>}}} | acceptance ({{{Boolean}}}) | none ({{{Void}}} |
+| Mealy machine | {{{Mealy Machine<S,I,T,O>}}} | none ({{{Void}}}) | output symbol ({{{O}}}) |
