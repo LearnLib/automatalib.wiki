@@ -1,6 +1,8 @@
 # Visualization with GraphVIZ DOT #
 AutomataLib provides a very convenient way of visualizing automata and graphs, using the well-known GraphVIZ DOT tool. Visualization here means both exporting them to a DOT file, which can be processed for rendering by external tools (such as those distributed with GraphVIZ), and also rendering and displaying them directly from your application using a Java interface. This page will guide you on how to accomplish this.
 
+The impatient reader may skip right to the [example](#example).
+
 ## Prerequisites ##
 In order to use DOT for visualizing automata and graphs, the [GraphVIZ](http://graphviz.org/) software has to be installed on your machine ([downloads page](http://graphviz.org/Download.php)). Additionally, the `dot` (`dot.exe` on Windows) utility has to be installed in a directory contained in the `PATH` environment variable.
 
