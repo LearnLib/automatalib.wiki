@@ -10,3 +10,5 @@ Welcome! Here, you'll hopefully find interesting information about AutomataLib. 
 ### Important Use Cases
 * [[Visualization with GraphVIZ DOT]]
 
+### For Contributors
+* [[Performing an AutomataLib Release]]
