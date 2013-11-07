@@ -1,0 +1,1 @@
+In AutomataLib, an alphabet is a *finite* ordered set of input symbols. Mathematically, it can be described as a set `S = { a_1, ..., a_n }`. 
