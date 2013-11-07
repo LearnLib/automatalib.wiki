@@ -8,6 +8,7 @@ Welcome! Here, you'll hopefully find interesting information about AutomataLib. 
 * [[State and Transition Properties]]
 
 ### Important Use Cases
+* [[Alphabets]]
 * [[Visualization with GraphVIZ DOT]]
 
 ### For Contributors
