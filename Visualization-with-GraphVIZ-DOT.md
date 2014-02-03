@@ -52,7 +52,7 @@ The following listing shows how a simple plottable graph can be visualized in a 
 ```java
 DOTPlottableGraph<?,?> graph = ...;
 
-try(Writer w = DOT.createDOTWriter(true);) { // true indicates that the dialog is modal
+try(Writer w = DOT.createDOTWriter(true)) { // true indicates that the dialog is modal
     GraphDOT.write(graph, w); // Requires handling of IOException!
 } // The automatic close() invocation causes the visualization window to appear. Note that
   // since the dialog was set to be modal, this call will block until the window is closed.
