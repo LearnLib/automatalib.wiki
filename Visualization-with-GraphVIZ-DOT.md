@@ -1,4 +1,3 @@
-# Visualization with GraphVIZ DOT #
 AutomataLib provides a very convenient way of visualizing automata and graphs, using the well-known GraphVIZ DOT tool. Visualization here means both exporting them to a DOT file, which can be processed for rendering by external tools (such as those distributed with GraphVIZ), and also rendering and displaying them directly from your application using a Java interface. This page will guide you on how to accomplish this.
 
 Impatient readers interested in application only may skip right to the [example](#example).
@@ -53,8 +52,8 @@ The following listing shows how a simple plottable graph can be visualized in a 
 ```java
 DOTPlottableGraph<?,?> graph = ...;
 
-Writer w = DOT.createDOTWriter(true); // true indicates that the dialog is modal
-GraphDOT.write(graph, w); // Requires handling of IOException!
-w.close(); // Causes the visualization window to appear. Note that since the dialog
-           // was set to be modal, this call will block until the window is closed.
+try(Writer w = DOT.createDOTWriter(true);) { // true indicates that the dialog is modal
+    GraphDOT.write(graph, w); // Requires handling of IOException!
+} // The automatic close() invocation causes the visualization window to appear. Note that
+  // since the dialog was set to be modal, this call will block until the window is closed.
 ```
