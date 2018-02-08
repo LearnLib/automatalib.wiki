@@ -12,4 +12,5 @@ Welcome! Here, you'll hopefully find interesting information about AutomataLib. 
 * [[Visualization with GraphVIZ DOT]]
 
 ### For Contributors
+* [[Branching Model]]
 * [[Performing an AutomataLib Release]]
