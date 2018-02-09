@@ -3,7 +3,7 @@ Our branching model is heavily inspired by the [branching model](http://nvie.com
 #### **master**
 
 This branch should always point to the latest released version.
-At best, its `HEAD` directly points to the tag from which the latest release was performed, so that building from the master branch should always produce the same artifacts that have been deployed to the central maven repository.
+At best, its `HEAD` directly points to the tag from which the latest release was performed, so that building from the master branch always produces the same artifacts that have been deployed to the central maven repository.
 
 Normally, no development should happen on this branch.
 Instead, only the tags of performed releases should be (incrementally) merged into this branch.
