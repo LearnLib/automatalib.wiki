@@ -38,7 +38,7 @@ In order to synchronize the changes of the release with the other branches, you 
 * merge the tag into the `master` branch:
 ```
 git checkout master
-git merge automatalib-1.2.3
+git merge automatalib-1.2.3 --ff-only
 ```
 
 * merge the `release` `HEAD` into the `develop` branch:
