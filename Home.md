@@ -2,6 +2,7 @@ Welcome! Here, you'll hopefully find interesting information about AutomataLib. 
 
 
 ### Setting up AutomataLib
+* [[List of AutomataLib Artifacts]]
 * [[Using Development Versions]]
 
 ### Design Decisions
