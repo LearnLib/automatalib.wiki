@@ -74,6 +74,8 @@ This page gives a short overview of the current Maven artifacts of AutomataLib. 
         for incrementally constructing DFAs (both prefix-closed and non-prefix-closed) and
         Mealy machines from a finite, incrementally growing set of example inputs/outputs.
     
+  * **automata-modelchecking-parent**: AutomataLib model checking libraries.
+    * **automata-modelchecking-ltsmin**: LTSmin Model Checker
   * **automata-util**: 
         This artifact provides various common utility operations for analyzing and manipulating
         automata and graphs, such as traversal, minimization and copying.
@@ -82,14 +84,13 @@ This page gives a short overview of the current Maven artifacts of AutomataLib. 
     * **automata-serialization-core**: Generic automata serialization core
     * **automata-serialization-aut**: (De-)Serializers for the AUT Format
     * **automata-serialization-dot**: Serializers for the DOT Format
+    * **automata-serialization-etf**: Serializers for LTSmin's Enumerated Table Format
+    * **automata-serialization-fsm**: Deserializers for the Finite State Machine format
     * **automata-serialization-saf**: (De-)Serializers for the Simple Automaton Format
     * **automata-serialization-taf**: (De-)Serializers for the Textual Automaton Format
     * **automata-serialization-learnlibv2**: (De-)Serializers for the legacy LearnLibV2 format
-  * **automata-visualization-parent**: 
-        Automata and Graph visualization libraries.
-    
+  * **automata-visualization-parent**: Automata and Graph visualization libraries.
     * **automata-dot-visualizer**: 
         This artifact contains a visualization implementation for the GraphVIZ DOT (http://www.graphviz.org/) tool.
     
-    * **automata-jung-visualizer**: 
-        Visualizer using the Java Utility for Networks and Graphs
+    * **automata-jung-visualizer**: Visualizer using the Java Utility for Networks and Graphs
