@@ -3,7 +3,7 @@ This howto will guide you through the process of creating a release of AutomataL
 ## Prerequisites
 You need:
 - a Sonatype account (to create one, visit https://issues.sonatype.org/)
-- developer rights for the `net.automatalib` group at [Sonatype OSSRH][1] (contact [Malte Isberner][2] for this purpose)
+- developer rights for the `net.automatalib` group at [Sonatype OSSRH][1] (contact [Malte Isberner][2] or [Markus Frohme][4] for this purpose)
 - an installed and correctly configured GPG command line client
 - GPG keys and have your public key uploaded to hkp://pool.sks-keyservers.net/ (see [instructions][3])
 
@@ -77,3 +77,4 @@ If everything went well, the artifacts should be synced to Maven Central within 
 [1]: https://oss.sonatype.org/
 [2]: https://github.com/misberner
 [3]: https://docs.sonatype.org/display/Repository/How+To+Generate+PGP+Signatures+With+Maven
+[4]: https://github.com/mtf90
