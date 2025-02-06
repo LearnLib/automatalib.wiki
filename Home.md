@@ -13,6 +13,7 @@ Welcome! Here, you'll hopefully find interesting information about AutomataLib. 
 
 ### Important Use Cases
 * [[Alphabets]]
+* [[Instantiating Automata using Fluent Interface Builders]]
 * [[Visualization with GraphVIZ DOT]]
 
 ### For Contributors
