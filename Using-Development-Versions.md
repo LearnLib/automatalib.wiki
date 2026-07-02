@@ -3,11 +3,9 @@ Development (or snapshot) versions of AutomataLib are not deployed to the Maven 
 <repositories>
     <!-- ... other repositories ... -->
     <repository>
-        <id>sonatype-nexus-snapshots</id>
-        <name>Sonatype Nexus Snapshots</name>
-        <url>
-            https://oss.sonatype.org/content/repositories/snapshots
-        </url>
+        <name>Central Portal Snapshots</name>
+        <id>central-portal-snapshots</id>
+        <url>https://central.sonatype.com/repository/maven-snapshots/</url>
         <releases>
             <enabled>false</enabled>
         </releases>
