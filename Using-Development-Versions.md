@@ -13,6 +13,6 @@ Development (or snapshot) versions of AutomataLib are not deployed to the Maven 
             <enabled>true</enabled>
         </snapshots>
     </repository>
-    <!-- ... more other repositories ... -->
+    <!-- ... other repositories ... -->
 </repositories>
 ```
