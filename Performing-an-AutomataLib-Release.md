@@ -66,13 +66,11 @@ git push
 
 ### Step 3: Promote the release
 
-1. Open the Nexus UI at https://oss.sonatype.org/ and log in
-2. Under *Build Promotion*, click on *Staging repositories*
-3. In the list, select the staging repository (`netautomatalib-xxxx`), where `xxxx` is some number (usually `1001`)
-4. Click "Close" (you will be prompted for a comment). Closing can take some time. You can refresh regularly, but you will also receive an e-mail notification once the repository is closed.
-5. Once the repository appears with status "closed", select it and click "Release" (you will again be prompted for a comment).
-
-If everything went well, the artifacts should be synced to Maven Central within the next two hours.
+1. Open the Central UI at https://central.sonatype.com/ and log in
+2. Under your profile, click on View Deployments
+3. The overview should already show the "AutomataLib 1.2.3" deployment
+4. It may take some time until the deployment is "validated"
+5. Once validated, click "Publish" and wait for the process to finish. This may take some time.
 
 [1]: https://oss.sonatype.org/
 [2]: https://github.com/misberner
